@@ -1,0 +1,8 @@
+div:hover{
+    div:first-child{
+        color: green;
+    }
+    div:last-child{
+        color: blue;
+    }
+}
